@@ -3,7 +3,7 @@ Not actually a used file I don't think. They are all the same size and only seem
 
 There is also one .vag file for every .wav file.
 ## .wav
-Some are standard .wav files, Others are some other type of audio file. Needs more investigation.
+Some are standard .wav files, The others seem to be unsigned 8-bit PCM audio. Needs more investigation.
 ## .wai
 Standard .wav audio files.
 ## .img
