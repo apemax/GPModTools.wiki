@@ -29,7 +29,7 @@ Similar to the .feb files but there is only one. Needs more investigation.
 ## .grd
 Looks to contain the layout of all the domes. Needs more investigation.
 ## .stb
-Needs investigation.
+Seems to reference RDI IDs. Needs investigation.
 ## .col
 Needs investigation.
 ## .rec
