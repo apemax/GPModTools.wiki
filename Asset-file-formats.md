@@ -21,9 +21,9 @@ Needs investigation.
 ## .skn
 Needs investigation.
 ## .feb
-Contains at least mission briefings and debriefings, Perhaps also other mission data? Needs more investigation.
+Contains at least mission briefing and debriefing text, RDI IDs of 3D models used on briefing screen, RDI IDs of weapon 3D models used on weapon info screen as well as ammo type and amount. Still needs more investigation.
 ## .mot
-Contains at least mission objectives, Perhaps also other mission data? Needs more investigation.
+Contains at least mission objectives, Also contains two other groups of offsets to bytes of unknown use. Still needs more investigation.
 ## .mob
 Similar to the .feb files but there is only one. Needs more investigation.
 ## .grd
